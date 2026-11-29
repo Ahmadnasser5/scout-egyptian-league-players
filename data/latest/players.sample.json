@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "marwan-attia-al-ahly",
+    "name": "Marwan Attia",
+    "team": "Al Ahly",
+    "minutes": 630,
+    "role": "ball_winner",
+    "rating": {
+      "actual": 7.55,
+      "expected": 7.23,
+      "residual": 0.32,
+      "residual_vs_team": 0.19
+    },
+    "features": {
+      "goals_p90": 0.143,
+      "xg_p90": 0.06,
+      "shots_on_target_p90": 0.4,
+      "shots_p90": 1.7,
+      "passes_p90": 54.9,
+      "long_balls_p90": 6.1,
+      "xa_p90": 0.06,
+      "dribbles_p90": 0.6,
+      "tackles_p90": 2.4,
+      "interceptions_p90": 0.6,
+      "clearances_p90": 1.9,
+      "blocks_p90": 0.1,
+      "recoveries_p90": 2.4,
+      "poss_won_final_third_p90": 0.3,
+      "fouls_p90": 1.1,
+      "assists_p90": 0.143,
+      "chances_created_p90": 1.143,
+      "big_chances_created_p90": 0.0,
+      "yellow_cards_p90": 0.286,
+      "xgot_p90": 0.029
+    },
+    "percentiles": {
+      "goals_p90": 68,
+      "xg_p90": 50,
+      "shots_on_target_p90": 59,
+      "shots_p90": 68,
+      "passes_p90": 97,
+      "long_balls_p90": 99,
+      "xa_p90": 48,
+      "dribbles_p90": 69,
+      "tackles_p90": 90,
+      "interceptions_p90": 43,
+      "clearances_p90": 61,
+      "blocks_p90": 44,
+      "recoveries_p90": 28,
+      "poss_won_final_third_p90": 57,
+      "fouls_p90": 49,
+      "assists_p90": 74,
+      "chances_created_p90": 68,
+      "big_chances_created_p90": 0,
+      "yellow_cards_p90": 72,
+      "xgot_p90": 53
+    },
+    "features_z": [
+      -0.392,
+      0.134,
+      0.62,
+      2.291,
+      1.837,
+      -0.302,
+      0.522,
+      1.462,
+      -0.233,
+      0.281,
+      -0.473,
+      -0.592,
+      0.236,
+      -0.204,
+      0.333,
+      0.678,
+      -0.459
+    ],
+    "map": {
+      "x": -1.008,
+      "y": 1.085
+    },
+    "neighbors": [
+      {
+        "id": "mohanad-lasheen-pyramids-fc",
+        "distance": 2.97,
+        "close": true
+      },
+      {
+        "id": "karim-hafez-pyramids-fc",
+        "distance": 3.04,
+        "close": true
+      },
+      {
+        "id": "ali-hamdi-national-bank-of-egypt",
+        "distance": 3.3,
+        "close": false
+      },
+      {
+        "id": "eiad-el-askalny-pyramids-fc",
+        "distance": 3.46,
+        "close": false
+      },
+      {
+        "id": "mohamed-hany-al-ahly",
+        "distance": 3.56,
+        "close": false
+      },
+      {
+        "id": "mahmoud-adel-wadi-degla",
+        "distance": 3.63,
+        "close": false
+      },
+      {
+        "id": "mohamed-tony-al-ittihad-al-iskandary",
+        "distance": 3.67,
+        "close": false
+      },
+      {
+        "id": "amr-kalawa-ceramica-cleopatra",
+        "distance": 3.68,
+        "close": false
+      },
+      {
+        "id": "mahmoud-hamada-al-masry",
+        "distance": 3.68,
+        "close": false
+      },
+      {
+        "id": "ahmed-hany-ceramica-cleopatra",
+        "distance": 3.69,
+        "close": false
+      }
+    ]
+  },
+  {
+    "id": "zizo-al-ahly",
+    "name": "Zizo",
+    "team": "Al Ahly",
+    "minutes": 584,
+    "role": "creative_attacker",
+    "rating": {
+      "actual": 7.71,
+      "expected": 7.18,
+      "residual": 0.53,
+      "residual_vs_team": 0.41
+    },
+    "features": {
+      "goals_p90": 0.462,
+      "xg_p90": 0.43,
+      "shots_on_target_p90": 1.1,
+      "shots_p90": 2.2,
+      "passes_p90": 32.8,
+      "long_balls_p90": 0.9,
+      "xa_p90": 0.26,
+      "dribbles_p90": 0.5,
+      "tackles_p90": 0.3,
+      "interceptions_p90": 0.0,
+      "clearances_p90": 0.3,
+      "blocks_p90": 0.0,
+      "recoveries_p90": 1.5,
+      "poss_won_final_third_p90": 0.0,
+      "fouls_p90": 0.8,
+      "assists_p90": 0.154,
+      "chances_created_p90": 3.082,
+      "big_chances_created_p90": 0.308,
+      "yellow_cards_p90": 0.154,
+      "xgot_p90": 0.447
+    },
+    "percentiles": {
+      "goals_p90": 93,
+      "xg_p90": 96,
+      "shots_on_target_p90": 88,
+      "shots_p90": 81,
+      "passes_p90": 73,
+      "long_balls_p90": 21,
+      "xa_p90": 97,
+      "dribbles_p90": 63,
+      "tackles_p90": 4,
+      "interceptions_p90": 0,
+      "clearances_p90": 10,
+      "blocks_p90": 0,
+      "recoveries_p90": 7,
+      "poss_won_final_third_p90": 0,
+      "fouls_p90": 30,
+      "assists_p90": 78,
+      "chances_created_p90": 99,
+      "big_chances_created_p90": 95,
+      "yellow_cards_p90": 57,
+      "xgot_p90": 94
+    },
+    "features_z": [
+      2.278,
+      1.463,
+      1.003,
+      0.51,
+      -0.735,
+      2.362,
+      0.291,
+      -1.315,
+      -1.28,
+      -1.094,
+      -0.89,
+      -1.158,
+      -0.84,
+      -0.556,
+      2.94,
+      0.033,
+      2.133
+    ],
+    "map": {
+      "x": 4.426,
+      "y": 0.011
+    },
+    "neighbors": [
+      {
+        "id": "nasser-maher-pyramids-fc",
+        "distance": 2.5,
+        "close": true
+      },
+      {
+        "id": "zizo-wadi-degla",
+        "distance": 3.7,
+        "close": false
+      },
+      {
+        "id": "salah-bouchama-national-bank-of-egypt",
+        "distance": 3.76,
+        "close": false
+      },
+      {
+        "id": "odeh-fakhouri-pyramids-fc",
+        "distance": 3.86,
+        "close": false
+      },
+      {
+        "id": "hamza-hassan-wadi-degla",
+        "distance": 3.89,
+        "close": false
+      },
+      {
+        "id": "abdo-yehia-ghazl-el-mahalla",
+        "distance": 4.23,
+        "close": false
+      },
+      {
+        "id": "mohamed-hathout-enppi-club",
+        "distance": 4.27,
+        "close": false
+      },
+      {
+        "id": "salah-mohsen-al-masry",
+        "distance": 4.27,
+        "close": false
+      },
+      {
+        "id": "abdelrahman-el-banouby-fc-masr",
+        "distance": 4.3,
+        "close": false
+      },
+      {
+        "id": "monsef-bakrar-al-ahly",
+        "distance": 4.33,
+        "close": false
+      }
+    ]
+  },
+  {
+    "id": "nasser-maher-pyramids-fc",
+    "name": "Nasser Maher",
+    "team": "Pyramids FC",
+    "minutes": 420,
+    "role": "creative_attacker",
+    "rating": {
+      "actual": 6.93,
+      "expected": 6.96,
+      "residual": -0.03,
+      "residual_vs_team": -0.26
+    },
+    "features": {
+      "goals_p90": 0.429,
+      "xg_p90": 0.4,
+      "shots_on_target_p90": 0.9,
+      "shots_p90": 2.1,
+      "passes_p90": 29.6,
+      "long_balls_p90": 1.9,
+      "xa_p90": 0.19,
+      "dribbles_p90": 0.4,
+      "tackles_p90": 0.6,
+      "interceptions_p90": 0.0,
+      "clearances_p90": 0.6,
+      "blocks_p90": 0.0,
+      "recoveries_p90": 2.1,
+      "poss_won_final_third_p90": 0.0,
+      "fouls_p90": 0.6,
+      "assists_p90": 0.0,
+      "chances_created_p90": 1.929,
+      "big_chances_created_p90": 0.0,
+      "yellow_cards_p90": 0.429,
+      "xgot_p90": 0.45
+    },
+    "percentiles": {
+      "goals_p90": 90,
+      "xg_p90": 95,
+      "shots_on_target_p90": 81,
+      "shots_p90": 78,
+      "passes_p90": 64,
+      "long_balls_p90": 53,
+      "xa_p90": 90,
+      "dribbles_p90": 51,
+      "tackles_p90": 16,
+      "interceptions_p90": 0,
+      "clearances_p90": 26,
+      "blocks_p90": 0,
+      "recoveries_p90": 19,
+      "poss_won_final_third_p90": 0,
+      "fouls_p90": 21,
+      "assists_p90": 0,
+      "chances_created_p90": 90,
+      "big_chances_created_p90": 0,
+      "yellow_cards_p90": 89,
+      "xgot_p90": 94
+    },
+    "features_z": [
+      2.089,
+      1.135,
+      0.931,
+      0.252,
+      0.09,
+      1.481,
+      0.045,
+      -0.918,
+      -1.28,
+      -0.738,
+      -0.89,
+      -0.781,
+      -0.84,
+      -0.792,
+      1.389,
+      1.307,
+      2.149
+    ],
+    "map": {
+      "x": 3.298,
+      "y": -0.663
+    },
+    "neighbors": [
+      {
+        "id": "zizo-al-ahly",
+        "distance": 2.5,
+        "close": true
+      },
+      {
+        "id": "salah-bouchama-national-bank-of-egypt",
+        "distance": 2.93,
+        "close": true
+      },
+      {
+        "id": "ahmed-bahbah-petrojet",
+        "distance": 3.22,
+        "close": true
+      },
+      {
+        "id": "ahmed-madbouli-national-bank-of-egypt",
+        "distance": 3.22,
+        "close": true
+      },
+      {
+        "id": "abdelrahman-el-banouby-fc-masr",
+        "distance": 3.35,
+        "close": false
+      },
+      {
+        "id": "taher-mohamed-al-ahly",
+        "distance": 3.51,
+        "close": false
+      },
+      {
+        "id": "abdo-yehia-ghazl-el-mahalla",
+        "distance": 3.55,
+        "close": false
+      },
+      {
+        "id": "hamza-hassan-wadi-degla",
+        "distance": 3.65,
+        "close": false
+      },
+      {
+        "id": "salah-mohsen-al-masry",
+        "distance": 3.91,
+        "close": false
+      },
+      {
+        "id": "wajdi-nabhan-fc-masr",
+        "distance": 3.94,
+        "close": false
+      }
+    ]
+  },
+  {
+    "id": "zizo-wadi-degla",
+    "name": "Zizo",
+    "team": "Wadi Degla",
+    "minutes": 323,
+    "role": "creative_attacker",
+    "rating": {
+      "actual": 6.77,
+      "expected": 7.14,
+      "residual": -0.37,
+      "residual_vs_team": -0.47
+    },
+    "features": {
+      "goals_p90": 0.279,
+      "xg_p90": 0.25,
+      "shots_on_target_p90": 1.1,
+      "shots_p90": 1.7,
+      "passes_p90": 13.1,
+      "long_balls_p90": 0.3,
+      "xa_p90": 0.25,
+      "dribbles_p90": 0.6,
+      "tackles_p90": 0.8,
+      "interceptions_p90": 0.6,
+      "clearances_p90": 1.1,
+      "blocks_p90": 0.0,
+      "recoveries_p90": 2.0,
+      "poss_won_final_third_p90": 0.3,
+      "fouls_p90": 0.3,
+      "assists_p90": 0.279,
+      "chances_created_p90": 1.95,
+      "big_chances_created_p90": 0.279,
+      "yellow_cards_p90": 0.0,
+      "xgot_p90": 0.195
+    },
+    "percentiles": {
+      "goals_p90": 82,
+      "xg_p90": 83,
+      "shots_on_target_p90": 88,
+      "shots_p90": 68,
+      "passes_p90": 10,
+      "long_balls_p90": 8,
+      "xa_p90": 96,
+      "dribbles_p90": 69,
+      "tackles_p90": 24,
+      "interceptions_p90": 43,
+      "clearances_p90": 43,
+      "blocks_p90": 0,
+      "recoveries_p90": 17,
+      "poss_won_final_third_p90": 57,
+      "fouls_p90": 6,
+      "assists_p90": 88,
+      "chances_created_p90": 91,
+      "big_chances_created_p90": 93,
+      "yellow_cards_p90": 0,
+      "xgot_p90": 82
+    },
+    "features_z": [
+      1.078,
+      1.463,
+      0.62,
+      -1.079,
+      -1.475,
+      2.239,
+      0.522,
+      -0.654,
+      -0.233,
+      -0.272,
+      -0.89,
+      -0.844,
+      0.236,
+      -1.145,
+      1.419,
+      -0.823,
+      0.681
+    ],
+    "map": {
+      "x": 3.279,
+      "y": 0.209
+    },
+    "neighbors": [
+      {
+        "id": "monsef-bakrar-al-ahly",
+        "distance": 2.2,
+        "close": true
+      },
+      {
+        "id": "abdo-yehia-ghazl-el-mahalla",
+        "distance": 2.77,
+        "close": true
+      },
+      {
+        "id": "mohamed-mosaad-future",
+        "distance": 2.84,
+        "close": true
+      },
+      {
+        "id": "odeh-fakhouri-pyramids-fc",
+        "distance": 2.93,
+        "close": true
+      },
+      {
+        "id": "abdelrahman-el-banouby-fc-masr",
+        "distance": 2.95,
+        "close": true
+      },
+      {
+        "id": "mohamed-atef-el-gaish",
+        "distance": 3.03,
+        "close": true
+      },
+      {
+        "id": "ali-sulieman-al-masry",
+        "distance": 3.19,
+        "close": true
+      },
+      {
+        "id": "mahmoud-diasty-wadi-degla",
+        "distance": 3.27,
+        "close": true
+      },
+      {
+        "id": "mostafa-saad-fc-masr",
+        "distance": 3.32,
+        "close": false
+      },
+      {
+        "id": "mostafa-el-badry-petrojet",
+        "distance": 3.34,
+        "close": false
+      }
+    ]
+  },
+  {
+    "id": "ahmed-awad-abu-qair-semad",
+    "name": "Ahmed Awad",
+    "team": "Abu Qair Semad",
+    "minutes": 630,
+    "role": "centre_back",
+    "rating": {
+      "actual": 6.39,
+      "expected": 6.53,
+      "residual": -0.14,
+      "residual_vs_team": -0.01
+    },
+    "features": {
+      "goals_p90": 0.0,
+      "xg_p90": 0.01,
+      "shots_on_target_p90": 0.0,
+      "shots_p90": 0.1,
+      "passes_p90": 26.1,
+      "long_balls_p90": 4.3,
+      "xa_p90": 0.04,
+      "dribbles_p90": 0.0,
+      "tackles_p90": 0.1,
+      "interceptions_p90": 0.0,
+      "clearances_p90": 5.6,
+      "blocks_p90": 1.0,
+      "recoveries_p90": 1.9,
+      "poss_won_final_third_p90": 0.0,
+      "fouls_p90": 0.3,
+      "assists_p90": 0.0,
+      "chances_created_p90": 0.429,
+      "big_chances_created_p90": 0.0,
+      "yellow_cards_p90": 0.0,
+      "xgot_p90": 0.0
+    },
+    "percentiles": {
+      "goals_p90": 0,
+      "xg_p90": 12,
+      "shots_on_target_p90": 0,
+      "shots_p90": 7,
+      "passes_p90": 55,
+      "long_balls_p90": 87,
+      "xa_p90": 31,
+      "dribbles_p90": 0,
+      "tackles_p90": 2,
+      "interceptions_p90": 0,
+      "clearances_p90": 95,
+      "blocks_p90": 97,
+      "recoveries_p90": 15,
+      "poss_won_final_third_p90": 0,
+      "fouls_p90": 6,
+      "assists_p90": 0,
+      "chances_created_p90": 34,
+      "big_chances_created_p90": 0,
+      "yellow_cards_p90": 0,
+      "xgot_p90": 0
+    },
+    "features_z": [
+      -0.823,
+      -0.969,
+      -1.401,
+      -0.031,
+      1.267,
+      -0.596,
+      -1.159,
+      -1.579,
+      -1.28,
+      1.69,
+      2.143,
+      -0.906,
+      -0.84,
+      -1.145,
+      -0.627,
+      -0.823,
+      -0.672
+    ],
+    "map": {
+      "x": -2.846,
+      "y": -2.742
+    },
+    "neighbors": [
+      {
+        "id": "mohamed-ragab-smouha",
+        "distance": 2.15,
+        "close": true
+      },
+      {
+        "id": "mostafa-metawea-el-gouna",
+        "distance": 2.2,
+        "close": true
+      },
+      {
+        "id": "ahmed-abdelrasoul-smouha",
+        "distance": 2.21,
+        "close": true
+      },
+      {
+        "id": "ahmed-shokry-asyut-petrol",
+        "distance": 2.36,
+        "close": true
+      },
+      {
+        "id": "khaled-sobhi-al-masry",
+        "distance": 2.38,
+        "close": true
+      },
+      {
+        "id": "mohamed-camacho-el-gaish",
+        "distance": 2.45,
+        "close": true
+      },
+      {
+        "id": "mohamed-gomaa-abu-qair-semad",
+        "distance": 2.66,
+        "close": true
+      },
+      {
+        "id": "mostafa-ibrahim-al-ittihad-al-iskandary",
+        "distance": 2.73,
+        "close": true
+      },
+      {
+        "id": "alpha-turay-el-gouna",
+        "distance": 2.87,
+        "close": true
+      },
+      {
+        "id": "sharkia-future",
+        "distance": 2.89,
+        "close": true
+      }
+    ]
+  },
+  {
+    "id": "ahmed-khaled-abu-qair-semad",
+    "name": "Ahmed Khaled",
+    "team": "Abu Qair Semad",
+    "minutes": 217,
+    "role": "finisher",
+    "rating": {
+      "actual": 6.35,
+      "expected": 6.49,
+      "residual": -0.14,
+      "residual_vs_team": -0.01
+    },
+    "features": {
+      "goals_p90": 0.0,
+      "xg_p90": 0.0,
+      "shots_on_target_p90": 0.0,
+      "shots_p90": 0.0,
+      "passes_p90": 21.2,
+      "long_balls_p90": 0.4,
+      "xa_p90": 0.08,
+      "dribbles_p90": 0.4,
+      "tackles_p90": 0.4,
+      "interceptions_p90": 0.8,
+      "clearances_p90": 0.0,
+      "blocks_p90": 0.0,
+      "recoveries_p90": 4.1,
+      "poss_won_final_third_p90": 0.0,
+      "fouls_p90": 0.4,
+      "assists_p90": 0.0,
+      "chances_created_p90": 0.829,
+      "big_chances_created_p90": 0.0,
+      "yellow_cards_p90": 0.0,
+      "xgot_p90": 0.0
+    },
+    "percentiles": {
+      "goals_p90": 0,
+      "xg_p90": 0,
+      "shots_on_target_p90": 0,
+      "shots_p90": 0,
+      "passes_p90": 41,
+      "long_balls_p90": 9,
+      "xa_p90": 60,
+      "dribbles_p90": 51,
+      "tackles_p90": 8,
+      "interceptions_p90": 55,
+      "clearances_p90": 0,
+      "blocks_p90": 0,
+      "recoveries_p90": 72,
+      "poss_won_final_third_p90": 0,
+      "fouls_p90": 10,
+      "assists_p90": 0,
+      "chances_created_p90": 53,
+      "big_chances_created_p90": 0,
+      "yellow_cards_p90": 0,
+      "xgot_p90": 0
+    },
+    "features_z": [
+      -0.911,
+      -0.969,
+      -1.615,
+      -0.426,
+      -1.331,
+      -0.014,
+      0.045,
+      -1.183,
+      0.115,
+      -1.543,
+      -0.89,
+      0.478,
+      -0.84,
+      -1.027,
+      -0.088,
+      -0.823,
+      -0.672
+    ],
+    "map": {
+      "x": -0.481,
+      "y": 0.309
+    },
+    "neighbors": [
+      {
+        "id": "mohamed-sadek-el-qanah",
+        "distance": 3.14,
+        "close": true
+      },
+      {
+        "id": "abdalla-el-said-zamalek",
+        "distance": 3.15,
+        "close": true
+      },
+      {
+        "id": "abdelghani-mohamed-smouha",
+        "distance": 3.38,
+        "close": false
+      },
+      {
+        "id": "ahmed-kouka-al-ahly",
+        "distance": 3.47,
+        "close": false
+      },
+      {
+        "id": "ahmed-scholes-wadi-degla",
+        "distance": 3.52,
+        "close": false
+      },
+      {
+        "id": "mahmoud-shedid-kenawi-petrojet",
+        "distance": 3.52,
+        "close": false
+      },
+      {
+        "id": "osama-el-nagar-el-qanah",
+        "distance": 3.54,
+        "close": false
+      },
+      {
+        "id": "kibou-saidi-ghazl-el-mahalla",
+        "distance": 3.55,
+        "close": false
+      },
+      {
+        "id": "ahmed-zola-el-gaish",
+        "distance": 3.59,
+        "close": false
+      },
+      {
+        "id": "joseph-ochaya-al-mokawloon",
+        "distance": 3.62,
+        "close": false
+      }
+    ]
+  },
+  {
+    "id": "ali-hussein-abu-qair-semad",
+    "name": "Ali Hussein",
+    "team": "Abu Qair Semad",
+    "minutes": 370,
+    "role": "finisher",
+    "rating": {
+      "actual": 6.49,
+      "expected": 6.8,
+      "residual": -0.31,
+      "residual_vs_team": -0.19
+    },
+    "features": {
+      "goals_p90": 0.486,
+      "xg_p90": 0.31,
+      "shots_on_target_p90": 0.5,
+      "shots_p90": 1.9,
+      "passes_p90": 8.8,
+      "long_balls_p90": 0.2,
+      "xa_p90": 0.01,
+      "dribbles_p90": 0.5,
+      "tackles_p90": 0.2,
+      "interceptions_p90": 0.2,
+      "clearances_p90": 2.2,
+      "blocks_p90": 0.0,
+      "recoveries_p90": 0.7,
+      "poss_won_final_third_p90": 0.0,
+      "fouls_p90": 1.9,
+      "assists_p90": 0.0,
+      "chances_created_p90": 0.973,
+      "big_chances_created_p90": 0.0,
+      "yellow_cards_p90": 0.243,
+      "xgot_p90": 0.219
+    },
+    "percentiles": {
+      "goals_p90": 95,
+      "xg_p90": 90,
+      "shots_on_target_p90": 65,
+      "shots_p90": 73,
+      "passes_p90": 2,
+      "long_balls_p90": 5,
+      "xa_p90": 2,
+      "dribbles_p90": 63,
+      "tackles_p90": 2,
+      "interceptions_p90": 16,
+      "clearances_p90": 67,
+      "blocks_p90": 0,
+      "recoveries_p90": 3,
+      "poss_won_final_third_p90": 0,
+      "fouls_p90": 78,
+      "assists_p90": 0,
+      "chances_created_p90": 60,
+      "big_chances_created_p90": 0,
+      "yellow_cards_p90": 69,
+      "xgot_p90": 83
+    },
+    "features_z": [
+      1.496,
+      0.36,
+      0.781,
+      -1.425,
+      -1.631,
+      -1.047,
+      0.291,
+      -1.447,
+      -0.931,
+      0.45,
+      -0.89,
+      -1.662,
+      -0.84,
+      0.738,
+      0.105,
+      0.478,
+      0.831
+    ],
+    "map": {
+      "x": 2.521,
+      "y": -2.461
+    },
+    "neighbors": [
+      {
+        "id": "fares-hatem-el-gaish",
+        "distance": 2.93,
+        "close": true
+      },
+      {
+        "id": "hazem-el-askry-ghazl-el-mahalla",
+        "distance": 3.13,
+        "close": true
+      },
+      {
+        "id": "ahmed-yasser-rayan-national-bank-of-egypt",
+        "distance": 3.27,
+        "close": true
+      },
+      {
+        "id": "franck-boli-wadi-degla",
+        "distance": 3.32,
+        "close": false
+      },
+      {
+        "id": "marwan-mohsen-el-gouna",
+        "distance": 3.33,
+        "close": false
+      },
+      {
+        "id": "mahmoud-diasty-wadi-degla",
+        "distance": 3.39,
+        "close": false
+      },
+      {
+        "id": "mahmoud-kahraba-enppi-club",
+        "distance": 3.44,
+        "close": false
+      },
+      {
+        "id": "oday-dabbagh-zamalek",
+        "distance": 3.48,
+        "close": false
+      },
+      {
+        "id": "ahmed-bahbah-petrojet",
+        "distance": 3.5,
+        "close": false
+      },
+      {
+        "id": "hossam-hassan-al-ittihad-al-iskandary",
+        "distance": 3.55,
+        "close": false
+      }
+    ]
+  },
+  {
+    "id": "favour-akem-abu-qair-semad",
+    "name": "Favour Akem",
+    "team": "Abu Qair Semad",
+    "minutes": 237,
+    "role": "ball_winner",
+    "rating": {
+      "actual": 6.21,
+      "expected": 6.31,
+      "residual": -0.1,
+      "residual_vs_team": 0.03
+    },
+    "features": {
+      "goals_p90": 0.0,
+      "xg_p90": 0.02,
+      "shots_on_target_p90": 0.0,
+      "shots_p90": 0.8,
+      "passes_p90": 14.8,
+      "long_balls_p90": 0.0,
+      "xa_p90": 0.04,
+      "dribbles_p90": 0.0,
+      "tackles_p90": 2.3,
+      "interceptions_p90": 1.1,
+      "clearances_p90": 0.4,
+      "blocks_p90": 0.4,
+      "recoveries_p90": 6.1,
+      "poss_won_final_third_p90": 1.5,
+      "fouls_p90": 2.3,
+      "assists_p90": 0.0,
+      "chances_created_p90": 0.38,
+      "big_chances_created_p90": 0.0,
+      "yellow_cards_p90": 0.38,
+      "xgot_p90": 0.0
+    },
+    "percentiles": {
+      "goals_p90": 0,
+      "xg_p90": 24,
+      "shots_on_target_p90": 0,
+      "shots_p90": 42,
+      "passes_p90": 18,
+      "long_balls_p90": 0,
+      "xa_p90": 31,
+      "dribbles_p90": 0,
+      "tackles_p90": 88,
+      "interceptions_p90": 75,
+      "clearances_p90": 18,
+      "blocks_p90": 70,
+      "recoveries_p90": 95,
+      "poss_won_final_third_p90": 99,
+      "fouls_p90": 84,
+      "assists_p90": 0,
+      "chances_created_p90": 31,
+      "big_chances_created_p90": 0,
+      "yellow_cards_p90": 84,
+      "xgot_p90": 0
+    },
+    "features_z": [
+      -0.735,
+      -0.969,
+      -0.292,
+      -0.942,
+      -1.987,
+      -0.596,
+      -1.159,
+      1.329,
+      0.639,
+      -0.967,
+      0.582,
+      1.736,
+      2.92,
+      1.208,
+      -0.692,
+      1.1,
+      -0.672
+    ],
+    "map": {
+      "x": -0.212,
+      "y": 1.546
+    },
+    "neighbors": [
+      {
+        "id": "kenneth-semakula-al-ittihad-al-iskandary",
+        "distance": 3.57,
+        "close": false
+      },
+      {
+        "id": "omar-el-gazar-el-gouna",
+        "distance": 4.24,
+        "close": false
+      },
+      {
+        "id": "mohamed-osha-abu-qair-semad",
+        "distance": 4.31,
+        "close": false
+      },
+      {
+        "id": "yehia-mostafa-el-gaish",
+        "distance": 4.38,
+        "close": false
+      },
+      {
+        "id": "ahmed-nader-hawash-enppi-club",
+        "distance": 4.5,
+        "close": false
+      },
+      {
+        "id": "che-bodne-asyut-petrol",
+        "distance": 4.52,
+        "close": false
+      },
+      {
+        "id": "saviour-isaac-al-ittihad-al-iskandary",
+        "distance": 4.53,
+        "close": false
+      },
+      {
+        "id": "dokou-dodo-al-mokawloon",
+        "distance": 4.53,
+        "close": false
+      },
+      {
+        "id": "ahmed-ayman-wadi-degla",
+        "distance": 4.58,
+        "close": false
+      },
+      {
+        "id": "ahmed-scholes-wadi-degla",
+        "distance": 4.58,
+        "close": false
+      }
+    ]
+  },
+  {
+    "id": "gaber-kamel-abu-qair-semad",
+    "name": "Gaber Kamel",
+    "team": "Abu Qair Semad",
+    "minutes": 322,
+    "role": "centre_back",
+    "rating": {
+      "actual": 6.51,
+      "expected": 6.66,
+      "residual": -0.15,
+      "residual_vs_team": -0.02
+    },
+    "features": {
+      "goals_p90": 0.0,
+      "xg_p90": 0.0,
+      "shots_on_target_p90": 0.0,
+      "shots_p90": 0.0,
+      "passes_p90": 14.5,
+      "long_balls_p90": 1.1,
+      "xa_p90": 0.0,
+      "dribbles_p90": 0.3,
+      "tackles_p90": 0.8,
+      "interceptions_p90": 1.1,
+      "clearances_p90": 7.5,
+      "blocks_p90": 0.6,
+      "recoveries_p90": 0.6,
+      "poss_won_final_third_p90": 0.0,
+      "fouls_p90": 1.1,
+      "assists_p90": 0.0,
+      "chances_created_p90": 0.0,
+      "big_chances_created_p90": 0.0,
+      "yellow_cards_p90": 0.0,
+      "xgot_p90": 0.0
+    },
+    "percentiles": {
+      "goals_p90": 0,
+      "xg_p90": 0,
+      "shots_on_target_p90": 0,
+      "shots_p90": 0,
+      "passes_p90": 17,
+      "long_balls_p90": 28,
+      "xa_p90": 0,
+      "dribbles_p90": 37,
+      "tackles_p90": 24,
+      "interceptions_p90": 75,
+      "clearances_p90": 99,
+      "blocks_p90": 85,
+      "recoveries_p90": 1,
+      "poss_won_final_third_p90": 0,
+      "fouls_p90": 49,
+      "assists_p90": 0,
+      "chances_created_p90": 0,
+      "big_chances_created_p90": 0,
+      "yellow_cards_p90": 0,
+      "xgot_p90": 0
+    },
+    "features_z": [
+      -0.911,
+      -0.969,
+      -1.615,
+      -0.966,
+      -0.54,
+      -1.2,
+      -0.221,
+      -0.654,
+      0.639,
+      2.124,
+      1.166,
+      -1.724,
+      -0.84,
+      -0.204,
+      -1.203,
+      -0.823,
+      -0.672
+    ],
+    "map": {
+      "x": -2.469,
+      "y": -2.532
+    },
+    "neighbors": [
+      {
+        "id": "ahmed-shokry-asyut-petrol",
+        "distance": 2.16,
+        "close": true
+      },
+      {
+        "id": "momen-mahdy-el-qanah",
+        "distance": 2.3,
+        "close": true
+      },
+      {
+        "id": "mahmoud-alaa-asyut-petrol",
+        "distance": 2.42,
+        "close": true
+      },
+      {
+        "id": "osama-el-nagar-el-qanah",
+        "distance": 2.51,
+        "close": true
+      },
+      {
+        "id": "seif-elkhashab-enppi-club",
+        "distance": 2.59,
+        "close": true
+      },
+      {
+        "id": "alpha-turay-el-gouna",
+        "distance": 2.71,
+        "close": true
+      },
+      {
+        "id": "hassan-hussein-al-mokawloon",
+        "distance": 2.95,
+        "close": true
+      },
+      {
+        "id": "saber-el-shimi-el-gouna",
+        "distance": 2.97,
+        "close": true
+      },
+      {
+        "id": "nader-hesham-al-mokawloon",
+        "distance": 3.07,
+        "close": true
+      },
+      {
+        "id": "mohamed-hamed-al-mokawloon",
+        "distance": 3.15,
+        "close": true
+      }
+    ]
+  },
+  {
+    "id": "islam-ashraf-abu-qair-semad",
+    "name": "Islam Ashraf",
+    "team": "Abu Qair Semad",
+    "minutes": 256,
+    "role": "centre_back",
+    "rating": {
+      "actual": 6.96,
+      "expected": 6.84,
+      "residual": 0.12,
+      "residual_vs_team": 0.27
+    },
+    "features": {
+      "goals_p90": 0.0,
+      "xg_p90": 0.0,
+      "shots_on_target_p90": 0.0,
+      "shots_p90": 0.0,
+      "passes_p90": 13.4,
+      "long_balls_p90": 1.4,
+      "xa_p90": 0.03,
+      "dribbles_p90": 0.4,
+      "tackles_p90": 2.5,
+      "interceptions_p90": 1.4,
+      "clearances_p90": 5.3,
+      "blocks_p90": 0.4,
+      "recoveries_p90": 2.8,
+      "poss_won_final_third_p90": 0.0,
+      "fouls_p90": 1.1,
+      "assists_p90": 0.0,
+      "chances_created_p90": 0.352,
+      "big_chances_created_p90": 0.0,
+      "yellow_cards_p90": 0.352,
+      "xgot_p90": 0.0
+    },
+    "percentiles": {
+      "goals_p90": 0,
+      "xg_p90": 0,
+      "shots_on_target_p90": 0,
+      "shots_p90": 0,
+      "passes_p90": 12,
+      "long_balls_p90": 38,
+      "xa_p90": 23,
+      "dribbles_p90": 51,
+      "tackles_p90": 92,
+      "interceptions_p90": 88,
+      "clearances_p90": 92,
+      "blocks_p90": 70,
+      "recoveries_p90": 38,
+      "poss_won_final_third_p90": 0,
+      "fouls_p90": 49,
+      "assists_p90": 0,
+      "chances_created_p90": 30,
+      "big_chances_created_p90": 0,
+      "yellow_cards_p90": 81,
+      "xgot_p90": 0
+    },
+    "features_z": [
+      -0.911,
+      -0.969,
+      -1.615,
+      -1.055,
+      -0.279,
+      -0.745,
+      0.045,
+      1.594,
+      1.162,
+      1.611,
+      0.582,
+      -0.34,
+      -0.84,
+      -0.204,
+      -0.73,
+      0.976,
+      -0.672
+    ],
+    "map": {
+      "x": -2.605,
+      "y": -0.448
+    },
+    "neighbors": [
+      {
+        "id": "zaghloul-el-zoughbi-el-gaish",
+        "distance": 2.46,
+        "close": true
+      },
+      {
+        "id": "hesham-hafez-smouha",
+        "distance": 2.49,
+        "close": true
+      },
+      {
+        "id": "mohamed-alaa-abu-qair-semad",
+        "distance": 2.75,
+        "close": true
+      },
+      {
+        "id": "mohab-samy-el-qanah",
+        "distance": 2.76,
+        "close": true
+      },
+      {
+        "id": "mahmoud-alaa-asyut-petrol",
+        "distance": 2.82,
+        "close": true
+      },
+      {
+        "id": "omar-gaber-zamalek",
+        "distance": 2.86,
+        "close": true
+      },
+      {
+        "id": "khaled-reda-future",
+        "distance": 2.93,
+        "close": true
+      },
+      {
+        "id": "ali-gamal-smouha",
+        "distance": 3.0,
+        "close": true
+      },
+      {
+        "id": "yehia-zakaria-ghazl-el-mahalla",
+        "distance": 3.09,
+        "close": true
+      },
+      {
+        "id": "fares-nechat-djabri-ghazl-el-mahalla",
+        "distance": 3.14,
+        "close": true
+      }
+    ]
+  }
+]

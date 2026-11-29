@@ -1,0 +1,110 @@
+{
+  "note": "Copied manually from the outputs of notebooks 05-09; update when re-run.",
+  "rating_models": {
+    "cv": "leave-one-team-out",
+    "n_players": 225,
+    "rows": [
+      {
+        "model": "Mean baseline",
+        "mae": 0.33,
+        "rmse": null,
+        "r2": -0.04
+      },
+      {
+        "model": "Ridge",
+        "mae": 0.201,
+        "rmse": 0.26,
+        "r2": 0.58
+      },
+      {
+        "model": "Gradient Boosting",
+        "mae": 0.22,
+        "rmse": null,
+        "r2": 0.52
+      },
+      {
+        "model": "Random Forest",
+        "mae": 0.24,
+        "rmse": null,
+        "r2": 0.42
+      }
+    ]
+  },
+  "mlp_vs_ridge": {
+    "cv": "leave-one-team-out, mean of 3 seeds",
+    "rows": [
+      {
+        "model": "Ridge",
+        "r2_all": 0.58,
+        "r2_untuned_16_teams": 0.585,
+        "mae_all": 0.201
+      },
+      {
+        "model": "Linear net (sanity check)",
+        "r2_all": 0.577,
+        "r2_untuned_16_teams": 0.579,
+        "mae_all": 0.202
+      },
+      {
+        "model": "MLP 128-64-32 + weight decay",
+        "r2_all": 0.547,
+        "r2_untuned_16_teams": 0.536,
+        "mae_all": 0.211
+      },
+      {
+        "model": "MLP 128-64-32, 16 epochs",
+        "r2_all": 0.512,
+        "r2_untuned_16_teams": 0.499,
+        "mae_all": 0.217
+      },
+      {
+        "model": "MLP 16-8",
+        "r2_all": 0.5,
+        "r2_untuned_16_teams": 0.475,
+        "mae_all": 0.221
+      },
+      {
+        "model": "Linear net, under-trained",
+        "r2_all": 0.481,
+        "r2_untuned_16_teams": 0.492,
+        "mae_all": 0.225
+      }
+    ]
+  },
+  "autoencoder_vs_pca": {
+    "metric": "held-out reconstruction MSE, 5-fold (1.0 = predict the mean)",
+    "rows": [
+      {
+        "latent": 4,
+        "autoencoder": 0.427,
+        "autoencoder_std_seeds": 0.004,
+        "pca": 0.433
+      },
+      {
+        "latent": 8,
+        "autoencoder": 0.241,
+        "autoencoder_std_seeds": 0.002,
+        "pca": 0.219
+      }
+    ]
+  },
+  "neighbor_overlap_with_original_space_top5": {
+    "PCA-4": 1.69,
+    "AE-4": 1.88,
+    "PCA-8": 3.09,
+    "AE-8": 2.79
+  },
+  "similarity_stability": {
+    "overlap_top5_with_vs_without_rare_features": 3.51,
+    "same_team_share_of_top5": 0.052,
+    "same_team_random_baseline": 0.046
+  },
+  "clustering": {
+    "k": 4,
+    "silhouette": 0.136,
+    "bootstrap_ari_range": [
+      0.65,
+      0.72
+    ]
+  }
+}

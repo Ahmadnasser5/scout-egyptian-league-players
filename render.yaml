@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: touchline-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: DataDirectory
+        value: /app/data/latest
+      - key: Cors__Origins__0
+        sync: false

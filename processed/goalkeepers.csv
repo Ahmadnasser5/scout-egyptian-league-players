@@ -1,0 +1,26 @@
+Player,Team,Matches,Minutes,Goals,Assists,Goals + Assists,FotMob rating,Goals per 90,xG,xG per 90,xGOT,Shots on target per 90,Shots per 90,Accurate passes per 90,Chances created,Accurate long balls per 90,xA,xA per 90,xG + xA per 90,Successful dribbles per 90,Big chances missed,Defensive contributions per 90,Tackles per 90,Interceptions per 90,Clearances per 90,Blocks per 90,Recoveries per 90,Possession won final 3rd per 90,Fouls committed per 90,Yellow cards,Big chances created,Penalties awarded,Penalties conceded,Red cards,Clean sheets,Save percentage,Saves per 90,Goals prevented,Goals conceded per 90
+Mahmoud Genesh,Abu Qair Semad,6,540,,,,6.73,,,,,,,15.0,1.0,,0.1,0.01,0.01,,,1.5,,,1.5,,8.7,,,,,,,,1.0,75.7,4.7,-1.1,1.5
+Mostafa Ahmed Shobeir,Al Ahly,5,450,,,,6.68,,,,,,,16.2,,,0.0,0.0,0.0,,,1.4,0.2,,1.2,,8.0,,,,,,,,3.0,61.5,1.6,-2.3,1.0
+Sobhi Soliman,Al Ittihad Al Iskandary,7,630,,,,7.11,,,,,,,11.1,,,0.0,0.0,0.0,,,2.4,,,2.4,,8.0,,,,,,,,4.0,76.0,2.7,1.3,0.9
+Mahmoud Hamdy,Al Masry,5,450,,,,6.79,,,,,,,18.2,,,0.0,0.0,0.0,,,2.0,0.2,,1.8,,9.6,,,,,,,,1.0,72.7,3.2,-1.8,1.2
+Mahmoud Abou El-Saoud,Al Mokawloon,3,270,,,,6.23,,,,,,,13.3,,,0.0,0.0,0.0,,,2.0,,,2.0,,8.7,,,,,,,,1.0,71.4,3.3,-1.7,1.3
+Mohamed Fawzi,Al Mokawloon,4,360,,,,7.46,,,,,,,17.5,,,0.0,0.0,0.0,,,1.8,,,1.8,,8.8,,,,,,,,2.0,83.3,2.5,2.4,0.5
+Amgad Youssef,Asyut Petrol,6,540,,,,7.04,,,,,,,17.3,1.0,,0.1,0.01,0.01,,,1.2,,,1.2,,10.5,,,,,,,,1.0,80.0,4.0,0.2,1.0
+Mohamed Alaa,Ceramica Cleopatra,3,270,,,,7.59,,,,,,,15.0,,,0.0,0.0,0.0,0.3,,2.0,,,2.0,,10.3,,,,,,,,3.0,100.0,2.0,0.5,
+Mohamed Bassam,Ceramica Cleopatra,4,360,,,,6.29,,,,,,,21.5,,,0.0,0.0,0.0,,,,,,,,5.8,,,,,,,,1.0,58.8,2.5,-2.0,1.8
+Abdel Rahman Samir,ENPPI Club,7,630,,,,6.24,,,,,,,16.0,,,0.0,0.0,0.0,,,1.6,0.1,,1.4,,9.3,,,,,,,,1.0,54.5,2.6,-2.5,2.1
+Emad El Sayed,El Gaish,5,375,,,,5.89,,,,,,,15.4,,,0.0,0.01,0.01,,,1.2,0.2,,1.0,,7.9,,,,,,,,,55.6,2.4,-3.5,1.9
+Omar Radwan,El Gaish,3,249,,,,6.09,,,,,,,19.5,,,0.0,0.0,0.0,,,1.4,,,1.4,,9.4,,,,,,,1.0,1.0,50.0,1.4,-1.4,1.4
+Ahmed Masoud,El Gouna,3,256,,,,5.94,,,,,,,11.6,,,0.0,0.0,0.0,,,1.4,,,1.4,,8.1,,0.7,,,,1.0,,,50.0,1.1,-1.4,1.1
+Islam Reisha,El Gouna,5,374,,,,6.39,,,,,,,10.8,1.0,,0.0,0.0,0.0,,,2.4,,,2.4,,12.5,,0.2,,,,,,,61.1,2.6,-1.4,1.7
+Mohamed Shaaban,El Qanah,7,630,,,,7.31,,,,,,,8.9,,,0.0,0.0,0.0,,,2.9,0.1,0.1,2.6,,6.7,,,1.0,,,,,1.0,71.0,3.1,1.6,1.3
+Aly Lotfi,FC Masr,7,630,,,,6.76,,,,,,,19.0,,,0.0,0.0,0.0,,,0.6,,,0.6,,7.1,,,,,,,,2.0,69.2,2.6,-0.4,1.1
+Mostafa Makhlouf,Future,7,630,,,,7.09,,,,,,,19.1,,,0.0,0.0,0.0,,,2.0,,,2.0,,11.6,,0.1,,,,,,2.0,73.5,3.6,0.1,1.3
+Mohamed Amer,Ghazl El Mahalla,7,630,,,,6.08,,,,,,,13.1,,,0.0,0.0,0.0,,,0.7,,,0.7,,6.7,,,,,,,,1.0,56.0,2.0,-3.0,1.6
+Abdelaziz El Balouti,National Bank of Egypt,4,360,,,,6.2,,,,,,,13.3,,,0.0,0.0,0.0,,,1.0,,,1.0,,6.5,,,,,,,,1.0,58.3,1.8,-2.1,1.3
+Ahmed Sobhi,National Bank of Egypt,3,270,,,,6.83,,,,,,,14.7,,,0.0,0.0,0.0,,,1.0,,,1.0,,12.0,,,,,,,,1.0,72.7,2.7,-0.4,1.0
+Omar Mohamed,Petrojet,7,630,,,,6.25,,,,,,,11.9,1.0,,0.1,0.01,0.01,,,1.4,0.1,,1.3,,6.7,,,,,,,,,58.6,2.4,-5.2,1.7
+Ahmed El Shenawy,Pyramids FC,7,630,,,,7.02,,,,,,,19.6,,,0.0,0.0,0.0,,,0.7,,,0.7,,8.4,,,,,,,,4.0,83.3,2.1,-0.8,0.4
+Ahmed Mayhoub,Smouha,7,630,,,,6.77,,,,,,,17.1,,,0.0,0.0,0.0,,,1.1,,,1.1,,8.4,,,,,,,,4.0,75.0,1.7,0.5,0.6
+Amr Hossam,Wadi Degla,7,630,,,,6.96,,,,,,,14.0,,,0.0,0.0,0.0,,,0.4,,,0.4,,9.6,,,,,,,,2.0,77.8,4.0,1.0,1.1
+Al Mahdi Soliman,Zamalek,6,540,,,,7.07,,,,,,,16.5,,,0.0,0.0,0.0,,,0.7,,,0.7,,7.2,,,,,,,,4.0,85.0,2.8,0.4,0.5

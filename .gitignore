@@ -1,0 +1,14 @@
+.dotnet-home/
+api/bin/
+api/obj/
+web/node_modules/
+web/dist/
+web/.env
+web/.env.local
+.env
+.env.*
+!.env.example
+!.env.*.example
+.vs/
+__pycache__/
+*.py[cod]

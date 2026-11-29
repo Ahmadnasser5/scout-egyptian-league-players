@@ -1,0 +1,233 @@
+{
+  "schema_version": "1.0",
+  "data_version": "2026-27_md05_v1",
+  "season": "2026/27",
+  "league": "Egyptian Premier League",
+  "last_updated": "2026-10-11",
+  "matchdays_played": 5,
+  "min_minutes": 180,
+  "n_players": 225,
+  "close_threshold": 3.45,
+  "median_distance": 5.59,
+  "rating_rmse": 0.26,
+  "map_explained_variance": 0.44,
+  "similarity_features": [
+    "xg_p90",
+    "shots_on_target_p90",
+    "shots_p90",
+    "passes_p90",
+    "long_balls_p90",
+    "xa_p90",
+    "dribbles_p90",
+    "tackles_p90",
+    "interceptions_p90",
+    "clearances_p90",
+    "blocks_p90",
+    "recoveries_p90",
+    "poss_won_final_third_p90",
+    "fouls_p90",
+    "chances_created_p90",
+    "yellow_cards_p90",
+    "xgot_p90"
+  ],
+  "features": [
+    {
+      "key": "goals_p90",
+      "name_en": "Goals",
+      "group": "Outcome",
+      "in_similarity": false,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "xg_p90",
+      "name_en": "Expected goals",
+      "group": "Attack",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "shots_on_target_p90",
+      "name_en": "Shots on target",
+      "group": "Attack",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "shots_p90",
+      "name_en": "Shots",
+      "group": "Attack",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "passes_p90",
+      "name_en": "Accurate passes",
+      "group": "Passing",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "long_balls_p90",
+      "name_en": "Accurate long balls",
+      "group": "Passing",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "xa_p90",
+      "name_en": "Expected assists",
+      "group": "Creation",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "dribbles_p90",
+      "name_en": "Successful dribbles",
+      "group": "Creation",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "tackles_p90",
+      "name_en": "Tackles",
+      "group": "Defending",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "interceptions_p90",
+      "name_en": "Interceptions",
+      "group": "Defending",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "clearances_p90",
+      "name_en": "Clearances",
+      "group": "Defending",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "blocks_p90",
+      "name_en": "Blocks",
+      "group": "Defending",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "recoveries_p90",
+      "name_en": "Recoveries",
+      "group": "Defending",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "poss_won_final_third_p90",
+      "name_en": "Possession won in final third",
+      "group": "Defending",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "fouls_p90",
+      "name_en": "Fouls committed",
+      "group": "Discipline",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "assists_p90",
+      "name_en": "Assists",
+      "group": "Outcome",
+      "in_similarity": false,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "chances_created_p90",
+      "name_en": "Chances created",
+      "group": "Creation",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "big_chances_created_p90",
+      "name_en": "Big chances created",
+      "group": "Outcome",
+      "in_similarity": false,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "yellow_cards_p90",
+      "name_en": "Yellow cards",
+      "group": "Discipline",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    },
+    {
+      "key": "xgot_p90",
+      "name_en": "Expected goals on target",
+      "group": "Attack",
+      "in_similarity": true,
+      "tooltip_en": "",
+      "tooltip_ar": ""
+    }
+  ],
+  "roles": [
+    {
+      "id": "ball_winner",
+      "label_en": "Ball winner",
+      "label_ar": "لاعب قطع وسيطرة",
+      "color": "#0072B2",
+      "description_en": "Wins the ball: many tackles, interceptions and recoveries; rarely shoots.",
+      "n": 88
+    },
+    {
+      "id": "centre_back",
+      "label_en": "Centre-back",
+      "label_ar": "قلب دفاع",
+      "color": "#009E73",
+      "description_en": "Defensive anchor: many clearances, blocks and long balls.",
+      "n": 63
+    },
+    {
+      "id": "finisher",
+      "label_en": "Finisher",
+      "label_ar": "هدّاف",
+      "color": "#D55E00",
+      "description_en": "Goal threat: many shots and high xG; little involvement in build-up.",
+      "n": 42
+    },
+    {
+      "id": "creative_attacker",
+      "label_en": "Creative attacker",
+      "label_ar": "مهاجم مبدع",
+      "color": "#E69F00",
+      "description_en": "Creates and shoots: high expected assists, chances created and xG.",
+      "n": 32
+    }
+  ],
+  "source": {
+    "name": "FotMob",
+    "url": "https://www.fotmob.com"
+  }
+}
