@@ -1,12 +1,47 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { Search, ArrowUpRight, Activity, Users, Target, X, ChevronRight } from 'lucide-react';
+import { Search, ArrowUpRight, Activity, Users, Target, X, ChevronRight, Moon, Sun } from 'lucide-react';
 import './styles.css';
 
 const API = import.meta.env.VITE_API_URL || 'http://localhost:5000';
 const ROLE_NAMES = { centre_back: 'Centre back', ball_winner: 'Ball winner', finisher: 'Finisher', creative_attacker: 'Creative attacker' };
 const RADAR_KEYS = ['xa_p90', 'chances_created_p90', 'dribbles_p90', 'xg_p90', 'passes_p90'];
+const ROLE_IMPACT_KEYS = {
+  creative_attacker: ['xg_p90', 'xa_p90', 'chances_created_p90', 'dribbles_p90', 'passes_p90'],
+  finisher: ['xg_p90', 'xgot_p90', 'shots_p90', 'shots_on_target_p90', 'goals_p90'],
+  centre_back: ['clearances_p90', 'blocks_p90', 'long_balls_p90', 'tackles_p90', 'interceptions_p90'],
+  ball_winner: ['tackles_p90', 'interceptions_p90', 'recoveries_p90', 'poss_won_final_third_p90', 'clearances_p90'],
+};
 const fmt = (n, digits = 2) => Number.isFinite(Number(n)) ? Number(n).toFixed(digits) : '—';
+
+function percentileAmong(value, values) {
+  if (value === null || value === undefined || !Number.isFinite(Number(value)) || !values.length) return null;
+  const numericValue = Number(value);
+  const less = values.filter(peerValue => peerValue < numericValue).length;
+  const equal = values.filter(peerValue => peerValue === numericValue).length;
+  return ((less + equal / 2) / values.length) * 100;
+}
+
+function getImpactIndexes(players) {
+  const playersByRole = new Map();
+  players.forEach(player => {
+    if (!playersByRole.has(player.role)) playersByRole.set(player.role, []);
+    playersByRole.get(player.role).push(player);
+  });
+
+  const indexes = new Map();
+  playersByRole.forEach(rolePlayers => rolePlayers.forEach(player => {
+    const keys = ROLE_IMPACT_KEYS[player.role] || [];
+    const percentiles = keys.map(key => {
+      const values = rolePlayers.map(peer => peer.features?.[key])
+        .filter(value => value !== null && value !== undefined && Number.isFinite(Number(value)))
+        .map(Number);
+      return percentileAmong(player.features?.[key], values);
+    }).filter(value => value !== null);
+    indexes.set(player.id, percentiles.length ? Math.round(percentiles.reduce((sum, value) => sum + value, 0) / percentiles.length) : null);
+  }));
+  return indexes;
+}
 
 function getRolePeerProfile(player, players, meta) {
   const peers = players.filter(p => p.role === player.role && p.features);
@@ -17,9 +52,7 @@ function getRolePeerProfile(player, players, meta) {
     const value = player.features?.[feature.key];
     if (value === null || value === undefined || !Number.isFinite(Number(value)) || !values.length) return null;
     const numericValue = Number(value);
-    const less = values.filter(peerValue => peerValue < numericValue).length;
-    const equal = values.filter(peerValue => peerValue === numericValue).length;
-    const percentile = Math.round(((less + equal / 2) / values.length) * 100);
+    const percentile = Math.round(percentileAmong(numericValue, values));
     return { key: feature.key, label: feature.name_en, value: numericValue, percentile };
   }).filter(Boolean);
   const byKey = new Map(metrics.map(metric => [metric.key, metric]));
@@ -86,6 +119,14 @@ export function App() {
   const [compare, setCompare] = useState([]);
   const [comparing, setComparing] = useState(false);
   const [error, setError] = useState('');
+  const [theme, setTheme] = useState(() => {
+    try { return localStorage.getItem('touchline-theme') || 'light'; } catch { return 'light'; }
+  });
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem('touchline-theme', theme); } catch { /* Keep the selected theme for this session. */ }
+  }, [theme]);
 
   useEffect(() => {
     Promise.all([fetch(`${API}/api/meta`), fetch(`${API}/api/players?pageSize=500`)]).then(async ([m, p]) => {
@@ -97,10 +138,14 @@ export function App() {
 
   const teams = useMemo(() => ['All teams', ...new Set(players.map(p => p.team).filter(Boolean).sort())], [players]);
   const roles = useMemo(() => ['All roles', ...new Set(players.map(p => p.role).filter(Boolean))], [players]);
+  const impactIndexes = useMemo(() => getImpactIndexes(players), [players]);
   const filtered = useMemo(() => players.filter(p =>
     (p.name?.toLowerCase().includes(query.toLowerCase()) || p.team?.toLowerCase().includes(query.toLowerCase())) &&
     (team === 'All teams' || p.team === team) && (role === 'All roles' || p.role === role)
   ), [players, query, team, role]);
+  const sortedPlayers = useMemo(() => [...filtered].sort((a, b) =>
+    (impactIndexes.get(b.id) ?? -1) - (impactIndexes.get(a.id) ?? -1)
+  ), [filtered, impactIndexes]);
   const leaders = useMemo(() => [...players].sort((a,b) => (b.rating?.actual || 0) - (a.rating?.actual || 0)).slice(0, 5), [players]);
   const peerProfile = useMemo(() => selected ? getRolePeerProfile(selected, players, meta) : null, [selected, players, meta]);
   const selectedRoleLabel = ROLE_NAMES[selected?.role] || selected?.role?.replaceAll('_', ' ') || 'role';
@@ -111,7 +156,7 @@ export function App() {
   return <main className="shell">
     <header className="topbar"><a className="brand" href="#"><span className="brand-mark">T</span><span>TOUCHLINE<span className="brand-sub">SCOUTING INTELLIGENCE</span></span></a>
       <nav><a className="active" href="#players">Players</a><a href="#leaders">Top performers</a><span className="season">{meta?.season || 'Egyptian Premier League'} <i /></span></nav>
-      <div className="live"><span /> DATA UPDATED {meta?.last_updated || '—'}</div>
+      <div className="header-tools"><button className="theme-toggle" type="button" onClick={() => setTheme(current => current === 'dark' ? 'light' : 'dark')} aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`} aria-pressed={theme === 'dark'}>{theme === 'dark' ? <Sun size={16}/> : <Moon size={16}/>}<span>{theme === 'dark' ? 'Light mode' : 'Dark mode'}</span></button><div className="live"><span /> DATA UPDATED {meta?.last_updated || '—'}</div></div>
     </header>
     <section className="hero"><div className="hero-copy"><div className="eyebrow"><span /> THE EGYPTIAN PREMIER LEAGUE · {meta?.season || '2026/27'}</div>
       <h1>Find your next<br/><em>difference maker.</em></h1><p>Explore player performance, discover stylistic matches, and uncover talent hiding in plain sight.</p>
@@ -122,8 +167,8 @@ export function App() {
     <section className="content" id="players"><div className="section-heading"><div><div className="eyebrow dark">PLAYER DATABASE</div><h2>Know the player.<br/><em>See the potential.</em></h2></div><p>Filter the league by club or playing style. Select a player to see their profile and closest statistical matches.</p></div>
       <div className="toolbar"><label className="search"><Search size={18}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search players or clubs..."/><kbd>⌘ K</kbd></label><select value={team} onChange={e=>setTeam(e.target.value)}>{teams.map(t=><option key={t}>{t}</option>)}</select><select value={role} onChange={e=>setRole(e.target.value)}>{roles.map(r=><option key={r} value={r}>{r==='All roles'?r:ROLE_NAMES[r]||r}</option>)}</select><span className="result-count">{filtered.length} PLAYERS</span></div>
       {error && <div className="error">{error}</div>}
-      <div className="table-wrap"><table><thead><tr><th>PLAYER</th><th>CLUB</th><th>PLAYING STYLE</th><th>MINUTES</th><th>RATING</th><th>COMPARE</th><th></th></tr></thead><tbody>
-        {filtered.map((p,i)=><tr key={p.id} onClick={()=>setSelected(p)}><td><span className="rank">{String(i+1).padStart(3,'0')}</span><b>{p.name}</b></td><td className="muted">{p.team}</td><td><span className="role-tag">{ROLE_NAMES[p.role]||p.role?.replaceAll('_',' ')}</span></td><td className="muted">{Number(p.minutes).toLocaleString()}</td><td><span className="rating">{fmt(p.rating?.actual)}</span></td><td><button className={`compare-btn ${compare.some(x=>x.id===p.id)?'chosen':''}`} onClick={e=>{e.stopPropagation();toggleCompare(p)}}>{compare.some(x=>x.id===p.id)?'Added':'Compare'}</button></td><td><ChevronRight size={17}/></td></tr>)}
+      <div className="table-wrap"><table><thead><tr><th>PLAYER</th><th>CLUB</th><th>PLAYING STYLE</th><th>MINUTES</th><th>RATING</th><th><span className="impact-heading" title="Average percentile across five role-specific metrics among role peers">IMPACT INDEX <span aria-hidden="true">↓</span></span></th><th>COMPARE</th><th></th></tr></thead><tbody>
+        {sortedPlayers.map((p,i)=>{const impact=impactIndexes.get(p.id);return <tr key={p.id} onClick={()=>setSelected(p)}><td><span className="rank">{String(i+1).padStart(3,'0')}</span><b>{p.name}</b></td><td className="muted">{p.team}</td><td><span className="role-tag">{ROLE_NAMES[p.role]||p.role?.replaceAll('_',' ')}</span></td><td className="muted">{Number(p.minutes).toLocaleString()}</td><td><span className="rating">{fmt(p.rating?.actual)}</span></td><td><div className="impact-cell"><b>{impact ?? '—'}</b>{impact !== null && impact !== undefined && <span className="impact-track"><i style={{width:`${impact}%`}}/></span>}</div></td><td><button className={`compare-btn ${compare.some(x=>x.id===p.id)?'chosen':''}`} onClick={e=>{e.stopPropagation();toggleCompare(p)}}>{compare.some(x=>x.id===p.id)?'Added':'Compare'}</button></td><td><ChevronRight size={17}/></td></tr>})}
       </tbody></table>{!filtered.length && !error && <div className="empty">No players match those filters.</div>}</div>
     </section>
     <section className="leaders" id="leaders"><div className="leader-intro"><div className="eyebrow"><span/> FORM WATCH</div><h2>Early season<br/><em>standouts.</em></h2><p>Top rated players in the current dataset.</p></div><div className="leader-list">{leaders.map((p,i)=><button className="leader-row" key={p.id} onClick={()=>setSelected(p)}><span className="leader-num">0{i+1}</span><span className="leader-name"><b>{p.name}</b><small>{p.team} · {ROLE_NAMES[p.role]||p.role}</small></span><span className="leader-score">{fmt(p.rating?.actual)}<small>RATING</small></span><ArrowUpRight size={17}/></button>)}</div></section>
